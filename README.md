@@ -75,6 +75,10 @@ composer serve
             <td align="center"><img src="public/assets/branding/icon-chat-code-white.svg" alt="Chat Code White" width="40" height="40"></td>
             <td align="center"><img src="public/assets/branding/icon-scan-dark-extra-solid.svg" alt="Scan Dark" width="40" height="40"></td>
           </tr>
+          <tr>
+            <td align="center"><img src="public/assets/branding/icon-scan-dark-thin.svg" alt="Scan Dark Thin" width="40" height="40"></td>
+            <td align="center"><img src="public/assets/branding/icon-scan-dark-thick.svg" alt="Scan Dark Thick" width="40" height="40"></td>
+          </tr>
         </tbody>
       </table>
     </td>
