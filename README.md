@@ -12,11 +12,11 @@
 # BravoPHP
 
 ![Version](https://img.shields.io/badge/version-0.2.0-blue)
+[![Downloads](https://img.shields.io/github/downloads/kodestercom/BravoPHP/total)](https://github.com/kodestercom/BravoPHP/releases)
 [![License: MIT (Free)](public/assets/badges/license-badge.svg)](LICENSE)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4)
 [![Tests: passing](public/assets/badges/tests-badge.svg)](.github/workflows/ci.yml)
 [![Releases](public/assets/badges/releases-badge.svg)](https://example.com)
-[![Downloads](https://img.shields.io/github/downloads/kodestercom/BravoPHP/total)](https://github.com/kodestercom/BravoPHP/releases)
 
 **BravoPHP** (Bravo Framework PHP) adalah *framework* PHP ringan dan mandiri untuk membangun aplikasi web dan API. Dikembangkan dari nol atas inisiatif menghadirkan *framework* yang sederhana, ringan, dan cepat dengan filosofi *zero-bloat*, BravoPHP memanfaatkan fitur bawaan PHP dan tidak mewajibkan *dependency Composer saat runtime*. Dengan demikian, proyek tetap ringkas dan pengembang dapat memilih komponen sesuai kebutuhan. *Framework* ini menyediakan fondasi HTTP, *routing* dan *middleware*, *dependency container*, konfigurasi, *view* PHP, validasi, akses database berbasis PDO, migrasi dan seeder, autentikasi sesi dan JWT, perlindungan CSRF, *cache*, *queue*, *logging*, serta utilitas CLI. BravoPHP dikembangkan dan dikelola oleh Kodester.
 
