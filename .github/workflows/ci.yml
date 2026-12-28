@@ -17,7 +17,7 @@ jobs:
         env:
           MYSQL_ROOT_PASSWORD: root
           MYSQL_ROOT_HOST: '%'
-          MYSQL_DATABASE: bravolite_test
+          MYSQL_DATABASE: bravophp_test
         ports:
           - 3306:3306
         options: >-
@@ -36,7 +36,7 @@ jobs:
       - run: composer test
       - name: Test MySQL integration
         env:
-          BRAVO_MYSQL_DSN: mysql:host=127.0.0.1;port=3306;dbname=bravolite_test;charset=utf8mb4
+          BRAVO_MYSQL_DSN: mysql:host=127.0.0.1;port=3306;dbname=bravophp_test;charset=utf8mb4
           BRAVO_MYSQL_USER: root
           BRAVO_MYSQL_PASSWORD: root
         run: php tests/mysql-integration.php

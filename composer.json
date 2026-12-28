@@ -2,7 +2,15 @@
   "name": "kodester/bravophp",
   "description": "Bravo Framework PHP - a lightweight, zero-bloat PHP framework by Kodester.",
   "type": "project",
+  "homepage": "https://github.com/kodestercom/BravoPHP",
+  "keywords": ["php", "framework", "bravophp", "lightweight", "zero-bloat", "mvc", "api"],
   "license": "MIT",
+  "authors": [
+    {
+      "name": "kodester",
+      "homepage": "https://kodester.com"
+    }
+  ],
   "require": {
     "php": ">=8.2"
   },

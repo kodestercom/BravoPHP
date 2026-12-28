@@ -11,7 +11,7 @@
 
 # BravoPHP
 
-![Version](https://img.shields.io/badge/version-0.2.0-blue)
+[![Version](https://img.shields.io/packagist/v/kodester/bravophp?color=blue)](https://packagist.org/packages/kodester/bravophp)
 [![Downloads](https://img.shields.io/packagist/dt/kodester/bravophp?color=088755)](https://packagist.org/packages/kodester/bravophp)
 [![License: MIT (Free)](https://img.shields.io/badge/License-MIT%20(Free)-brightgreen)](LICENSE)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4)
