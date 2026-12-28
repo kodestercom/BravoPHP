@@ -32,7 +32,7 @@ composer serve
 
 <table width="100%">
   <tr>
-    <td width="62%" valign="top">
+    <td width="52%" valign="top">
       <table width="100%">
         <thead>
           <tr>
@@ -51,33 +51,43 @@ composer serve
         </tbody>
       </table>
     </td>
-    <td width="38%" valign="top">
+    <td width="48%" valign="top">
       <table width="100%">
         <thead>
           <tr>
-            <th colspan="2">Logo &amp; Ikon</th>
+            <th colspan="3">Logo &amp; Ikon</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td align="center"><img src="public/assets/branding/icon-mini-ide-dark.svg" alt="Mini IDE Dark" width="40" height="40"></td>
-            <td align="center"><img src="public/assets/branding/icon-live-circle-dark.svg" alt="Live Circle Dark" width="40" height="40"></td>
+            <td align="center"><img src="public/assets/branding/icon-mini-ide-dark.svg" alt="Mini IDE Dark" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-live-circle-dark.svg" alt="Live Circle Dark" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-bracket-accent.svg" alt="Bracket Accent" width="36" height="36"></td>
           </tr>
           <tr>
-            <td align="center"><img src="public/assets/branding/icon-bracket-accent.svg" alt="Bracket Accent" width="40" height="40"></td>
-            <td align="center"><img src="public/assets/branding/icon-bracket-white.svg" alt="Bracket White" width="40" height="40"></td>
+            <td align="center"><img src="public/assets/branding/icon-bracket-white.svg" alt="Bracket White" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-chat-code-accent.svg" alt="Chat Code Accent" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-chat-code-slate.svg" alt="Chat Code Slate" width="36" height="36"></td>
           </tr>
           <tr>
-            <td align="center"><img src="public/assets/branding/icon-chat-code-accent.svg" alt="Chat Code Accent" width="40" height="40"></td>
-            <td align="center"><img src="public/assets/branding/icon-chat-code-slate.svg" alt="Chat Code Slate" width="40" height="40"></td>
+            <td align="center"><img src="public/assets/branding/icon-chat-code-white.svg" alt="Chat Code White" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-scan-dark-extra-solid.svg" alt="Scan Dark" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-scan-dark-thin.svg" alt="Scan Dark Thin" width="36" height="36"></td>
           </tr>
           <tr>
-            <td align="center"><img src="public/assets/branding/icon-chat-code-white.svg" alt="Chat Code White" width="40" height="40"></td>
-            <td align="center"><img src="public/assets/branding/icon-scan-dark-extra-solid.svg" alt="Scan Dark" width="40" height="40"></td>
+            <td align="center"><img src="public/assets/branding/icon-scan-dark-thick.svg" alt="Scan Dark Thick" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-window-code-accent.svg" alt="Window Code Accent" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-window-code-white.svg" alt="Window Code White" width="36" height="36"></td>
           </tr>
           <tr>
-            <td align="center"><img src="public/assets/branding/icon-scan-dark-thin.svg" alt="Scan Dark Thin" width="40" height="40"></td>
-            <td align="center"><img src="public/assets/branding/icon-scan-dark-thick.svg" alt="Scan Dark Thick" width="40" height="40"></td>
+            <td align="center"><img src="public/assets/branding/symbol-accent.svg" alt="Symbol Accent" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/symbol-white.svg" alt="Symbol White" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-scan-frame-accent.svg" alt="Scan Frame Accent" width="36" height="36"></td>
+          </tr>
+          <tr>
+            <td align="center"><img src="public/assets/branding/icon-scan-frame-white.svg" alt="Scan Frame White" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-circle-dot-accent.svg" alt="Circle Dot Accent" width="36" height="36"></td>
+            <td align="center"><img src="public/assets/branding/icon-circle-dot-white.svg" alt="Circle Dot White" width="36" height="36"></td>
           </tr>
         </tbody>
       </table>
