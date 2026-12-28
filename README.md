@@ -31,21 +31,54 @@ composer serve
 ```
 
 <table width="100%">
-  <thead>
-    <tr>
-      <th width="68%">Informasi</th>
-      <th width="32%">Nilai</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td width="68%">Pengembang dan pemegang hak cipta</td><td width="32%">Kodester</td></tr>
-    <tr><td width="68%">Website</td><td width="32%"><a href="https://kodester.com">https://kodester.com</a></td></tr>
-    <tr><td width="68%">Warna identitas</td><td width="32%"><code>#088755</code></td></tr>
-    <tr><td width="68%">Versi</td><td width="32%"><code>0.2.0</code></td></tr>
-    <tr><td width="68%">PHP minimum</td><td width="32%">8.2</td></tr>
-    <tr><td width="68%">Lisensi source code</td><td width="32%">MIT</td></tr>
-    <tr><td width="68%">Dependency runtime Composer</td><td width="32%">Tidak ada</td></tr>
-  </tbody>
+  <tr>
+    <td width="62%" valign="top">
+      <table width="100%">
+        <thead>
+          <tr>
+            <th width="60%">Informasi</th>
+            <th width="40%">Nilai</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Pengembang dan pemegang hak cipta</td><td>Kodester</td></tr>
+          <tr><td>Website</td><td><a href="https://kodester.com">https://kodester.com</a></td></tr>
+          <tr><td>Warna identitas</td><td><code>#088755</code></td></tr>
+          <tr><td>Versi</td><td><code>0.2.0</code></td></tr>
+          <tr><td>PHP minimum</td><td>8.2</td></tr>
+          <tr><td>Lisensi source code</td><td>MIT</td></tr>
+          <tr><td>Dependency runtime Composer</td><td>Tidak ada</td></tr>
+        </tbody>
+      </table>
+    </td>
+    <td width="38%" valign="top">
+      <table width="100%">
+        <thead>
+          <tr>
+            <th colspan="2">Logo &amp; Ikon</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td align="center"><img src="public/assets/branding/icon-mini-ide-dark.svg" alt="Mini IDE Dark" width="40" height="40"></td>
+            <td align="center"><img src="public/assets/branding/icon-live-circle-dark.svg" alt="Live Circle Dark" width="40" height="40"></td>
+          </tr>
+          <tr>
+            <td align="center"><img src="public/assets/branding/icon-bracket-accent.svg" alt="Bracket Accent" width="40" height="40"></td>
+            <td align="center"><img src="public/assets/branding/icon-bracket-white.svg" alt="Bracket White" width="40" height="40"></td>
+          </tr>
+          <tr>
+            <td align="center"><img src="public/assets/branding/icon-chat-code-accent.svg" alt="Chat Code Accent" width="40" height="40"></td>
+            <td align="center"><img src="public/assets/branding/icon-chat-code-slate.svg" alt="Chat Code Slate" width="40" height="40"></td>
+          </tr>
+          <tr>
+            <td align="center"><img src="public/assets/branding/icon-chat-code-white.svg" alt="Chat Code White" width="40" height="40"></td>
+            <td align="center"><img src="public/assets/branding/icon-scan-dark-extra-solid.svg" alt="Scan Dark" width="40" height="40"></td>
+          </tr>
+        </tbody>
+      </table>
+    </td>
+  </tr>
 </table>
 
 ## Status
