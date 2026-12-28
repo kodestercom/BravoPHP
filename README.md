@@ -41,7 +41,7 @@ composer serve
           </tr>
         </thead>
         <tbody>
-          <tr><td>Pengembang dan pemegang hak cipta kode sumber, logo, serta aset visual.</td><td>Kodester</td></tr>
+          <tr><td>Pengembang & pemegang hak cipta</td><td>Kodester</td></tr>
           <tr><td>Website</td><td><a href="https://kodester.com">https://kodester.com</a></td></tr>
           <tr><td>Warna identitas</td><td><code>#088755</code></td></tr>
           <tr><td>Versi</td><td><code>0.2.0</code></td></tr>
