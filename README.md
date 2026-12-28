@@ -22,6 +22,14 @@
 
 **English:** BravoPHP (Bravo Framework PHP) is a lightweight, standalone PHP framework for building web applications and APIs. Developed from scratch to provide a simple, lightweight, and fast framework guided by a zero-bloat philosophy, BravoPHP leverages native PHP features and requires no runtime Composer dependencies. This keeps projects lean while allowing developers to choose only the components they need. BravoPHP provides an HTTP foundation, routing and middleware, a dependency container, configuration, PHP views, validation, PDO-based database access, migrations and seeders, session and JWT authentication, CSRF protection, caching, queues, logging, and CLI utilities. It is developed and maintained by Kodester.
 
+## Quick Start
+
+```bash
+composer create-project kodester/bravophp my-app
+cd my-app
+composer serve
+```
+
 <table width="100%">
   <thead>
     <tr>
