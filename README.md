@@ -55,7 +55,7 @@ composer serve
       <table width="100%">
         <thead>
           <tr>
-            <th colspan="5">Logo &amp; Ikon</th>
+            <th colspan="6">Logo &amp; Ikon</th>
           </tr>
         </thead>
         <tbody>
@@ -65,36 +65,34 @@ composer serve
             <td align="center"><img src="public/assets/branding/icon-bracket-white.svg" alt="Bracket White" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-chat-code-accent.svg" alt="Chat Code Accent" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-chat-code-dark.svg" alt="Chat Code Dark" width="33" height="33"></td>
+            <td align="center"><img src="public/assets/branding/icon-chat-code-slate.svg" alt="Chat Code Slate" width="33" height="33"></td>
           </tr>
           <tr>
-            <td align="center"><img src="public/assets/branding/icon-chat-code-slate.svg" alt="Chat Code Slate" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-chat-code-white.svg" alt="Chat Code White" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-circle-dot-accent.svg" alt="Circle Dot Accent" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-circle-dot-dark.svg" alt="Circle Dot Dark" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-circle-dot-slate.svg" alt="Circle Dot Slate" width="33" height="33"></td>
-          </tr>
-          <tr>
             <td align="center"><img src="public/assets/branding/icon-circle-dot-white.svg" alt="Circle Dot White" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-live-circle-dark.svg" alt="Live Circle Dark" width="33" height="33"></td>
+          </tr>
+          <tr>
             <td align="center"><img src="public/assets/branding/icon-live-circle-light.svg" alt="Live Circle Light" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-mini-ide-dark.svg" alt="Mini IDE Dark" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-mini-ide-light.svg" alt="Mini IDE Light" width="33" height="33"></td>
-          </tr>
-          <tr>
             <td align="center"><img src="public/assets/branding/icon-scan-dark-extra-solid.svg" alt="Scan Dark Extra Solid" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-scan-dark-thick.svg" alt="Scan Dark Thick" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-scan-dark-thin.svg" alt="Scan Dark Thin" width="33" height="33"></td>
-            <td align="center"><img src="public/assets/branding/icon-scan-frame-accent.svg" alt="Scan Frame Accent" width="33" height="33"></td>
-            <td align="center"><img src="public/assets/branding/icon-scan-frame-dark.svg" alt="Scan Frame Dark" width="33" height="33"></td>
           </tr>
           <tr>
+            <td align="center"><img src="public/assets/branding/icon-scan-frame-accent.svg" alt="Scan Frame Accent" width="33" height="33"></td>
+            <td align="center"><img src="public/assets/branding/icon-scan-frame-dark.svg" alt="Scan Frame Dark" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-scan-frame-slate.svg" alt="Scan Frame Slate" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-scan-frame-white.svg" alt="Scan Frame White" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-scan-light-extra-solid.svg" alt="Scan Light Extra Solid" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-scan-light-thick.svg" alt="Scan Light Thick" width="33" height="33"></td>
-            <td align="center"><img src="public/assets/branding/icon-scan-light-thin.svg" alt="Scan Light Thin" width="33" height="33"></td>
           </tr>
           <tr>
+            <td align="center"><img src="public/assets/branding/icon-scan-light-thin.svg" alt="Scan Light Thin" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-window-code-accent.svg" alt="Window Code Accent" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/icon-window-code-white.svg" alt="Window Code White" width="33" height="33"></td>
             <td align="center"><img src="public/assets/branding/symbol-accent.svg" alt="Symbol Accent" width="33" height="33"></td>
