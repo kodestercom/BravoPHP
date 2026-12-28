@@ -39,7 +39,7 @@ composer serve
   </thead>
   <tbody>
     <tr><td width="68%">Pengembang dan pemegang hak cipta</td><td width="32%">Kodester</td></tr>
-    <tr><td width="68%">Website</td><td width="32%"><a href="https://kodester.com/">https://kodester.com/</a></td></tr>
+    <tr><td width="68%">Website</td><td width="32%"><a href="https://kodester.com">https://kodester.com</a></td></tr>
     <tr><td width="68%">Warna identitas</td><td width="32%"><code>#088755</code></td></tr>
     <tr><td width="68%">Versi</td><td width="32%"><code>0.2.0</code></td></tr>
     <tr><td width="68%">PHP minimum</td><td width="32%">8.2</td></tr>
