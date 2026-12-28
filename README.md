@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://kodester.com/">
+  <a href="https://kodester.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="public/assets/branding/kodester-live-circle-dark.svg">
       <img src="public/assets/branding/kodester-live-circle-light.svg" alt="Kodester.com" width="554" height="71" style="max-width: 100%; height: auto;">
@@ -57,7 +57,7 @@ BravoPHP 0.2.0 saat ini tersedia sebagai **beta** untuk evaluasi dan pengembanga
 <hr>
 
 <p align="center">
-  <a href="https://kodester.com/">
+  <a href="https://kodester.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="public/assets/branding/kodester-bracket-dark.svg">
       <img src="public/assets/branding/kodester-bracket-light.svg" alt="Kodester.com" width="601" height="71" style="max-width: 100%; height: auto;">
@@ -280,4 +280,4 @@ Direktori `src/` berisi core, `app/` berisi contoh aplikasi, dan direktori `rout
 
 ## Copyright dan lisensi
 
-Copyright © 2026 [Kodester.com](https://kodester.com/). Source code didistribusikan di bawah MIT; salin, modifikasi, dan distribusikan sesuai ketentuan `LICENSE` dengan tetap membawa pemberitahuan copyright dan lisensi. Identitas merek/logo BravoPHP dan Kodester tetap mengidentifikasi pemilik proyek.
+Copyright © 2026 [Kodester.com](https://kodester.com). Source code didistribusikan di bawah MIT; salin, modifikasi, dan distribusikan sesuai ketentuan `LICENSE` dengan tetap membawa pemberitahuan copyright dan lisensi. Identitas merek/logo BravoPHP dan Kodester tetap mengidentifikasi pemilik proyek.
