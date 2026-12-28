@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{namespace}};
+
+use BravoPHP\Base\BaseTask;
+
+final class {{class}} extends BaseTask
+{
+    public function run(array $arguments): int
+    {
+        return 0;
+    }
+}

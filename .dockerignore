@@ -1,0 +1,13 @@
+.env
+.git
+.gitignore
+/vendor
+/tests
+/storage/cache/data/*
+/storage/cache/routes/*
+/storage/cache/views/*
+/storage/logs/*
+/storage/queue/*
+/storage/sessions/*
+/storage/uploads/*
+/storage/*.sqlite

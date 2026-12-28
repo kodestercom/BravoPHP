@@ -1,0 +1,27 @@
+{
+  "name": "kodester/bravophp",
+  "description": "Bravo Framework PHP - a lightweight, zero-bloat PHP framework by Kodester.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "BravoPHP\\": "src/",
+      "App\\": "app/",
+      "Database\\Seeders\\": "database/seeders/"
+    },
+    "files": [
+      "app/Helpers/app_helpers.php",
+      "src/Support/helpers.php"
+    ]
+  },
+  "scripts": {
+    "test": "php tests/run.php",
+    "serve": "php -S 127.0.0.1:8000 -t public public/index.php"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}

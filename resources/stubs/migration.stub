@@ -1,0 +1,7 @@
+<?php
+
+declare(strict_types=1);
+
+return static function (PDO $pdo): void {
+    $pdo->exec('CREATE TABLE {{table}} (id INTEGER PRIMARY KEY, created_at VARCHAR(40) NOT NULL)');
+};

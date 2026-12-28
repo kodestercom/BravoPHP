@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="tests/bootstrap.php" colors="true" failOnWarning="true">
+    <testsuites>
+        <testsuite name="BravoPHP">
+            <directory>tests/PHPUnit</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>

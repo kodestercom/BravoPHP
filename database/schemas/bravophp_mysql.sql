@@ -1,0 +1,38 @@
+CREATE TABLE roles (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50) NOT NULL UNIQUE
+) ENGINE=InnoDB;
+
+CREATE TABLE users (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(254) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,
+    role_id BIGINT UNSIGNED NULL,
+    created_at VARCHAR(40) NOT NULL,
+    CONSTRAINT users_role_fk FOREIGN KEY (role_id) REFERENCES roles(id)
+) ENGINE=InnoDB;
+
+CREATE TABLE posts (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(180) NOT NULL,
+    slug VARCHAR(200) NOT NULL UNIQUE,
+    excerpt TEXT NOT NULL,
+    body LONGTEXT NOT NULL,
+    status VARCHAR(20) NOT NULL DEFAULT 'draft',
+    created_at VARCHAR(40) NOT NULL
+) ENGINE=InnoDB;
+
+CREATE TABLE jobs (
+    id VARCHAR(64) PRIMARY KEY,
+    type VARCHAR(255) NOT NULL,
+    payload LONGTEXT NOT NULL,
+    reserved TINYINT NOT NULL DEFAULT 0,
+    created_at VARCHAR(40) NOT NULL
+) ENGINE=InnoDB;
+
+CREATE TABLE bravo_rate_limits (
+    rate_key VARCHAR(64) PRIMARY KEY,
+    window_started BIGINT NOT NULL,
+    request_count INTEGER NOT NULL
+) ENGINE=InnoDB;
