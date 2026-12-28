@@ -13,7 +13,7 @@
 
 ![Version](https://img.shields.io/badge/version-0.2.0-blue)
 [![Downloads](https://img.shields.io/packagist/dt/kodester/bravophp?color=088755)](https://packagist.org/packages/kodester/bravophp)
-[![License: MIT](https://img.shields.io/packagist/l/kodester/bravophp)](LICENSE)
+[![License: MIT (Free)](https://img.shields.io/badge/License-MIT%20(Free)-brightgreen)](LICENSE)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4)
 [![Tests](https://github.com/kodestercom/BravoPHP/actions/workflows/ci.yml/badge.svg)](https://github.com/kodestercom/BravoPHP/actions/workflows/ci.yml)
 [![Releases](https://img.shields.io/github/v/release/kodestercom/BravoPHP)](https://github.com/kodestercom/BravoPHP/releases)
