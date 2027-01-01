@@ -40,3 +40,5 @@ jobs:
           BRAVO_MYSQL_USER: root
           BRAVO_MYSQL_PASSWORD: root
         run: php tests/mysql-integration.php
+      - name: Test Packagist install
+        run: composer create-project kodester/bravophp /tmp/test-bravo --no-cache --no-interaction
